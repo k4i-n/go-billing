@@ -6,9 +6,9 @@ toolchain go1.27.4
 
 require (
 	github.com/k4i-n/go-billing v0.2.0
-	github.com/stripe/stripe-go/v87 v87.1.0
+	github.com/stripe/stripe-go/v87 v87.2.0
 )
 
-require github.com/shopspring/decimal v1.4.0 // indirect
+require github.com/shopspring/decimal v1.5.0 // indirect
 
 replace github.com/k4i-n/go-billing => ../
